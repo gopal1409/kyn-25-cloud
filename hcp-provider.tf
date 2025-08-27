@@ -1,4 +1,4 @@
-terraform {
+/*terraform {
   required_providers {
     azurerm = {
       source  = "hashicorp/azurerm"
@@ -36,4 +36,4 @@ variable "subscription_id" {
  
 variable "tenant_id" {
   type = string
-}
+}*/
